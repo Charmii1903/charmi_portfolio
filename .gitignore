@@ -13,6 +13,7 @@ node_modules
 .next
 dist
 build
+
 .env
 
 *.mp4
@@ -20,3 +21,4 @@ build
 *.avi
 *.webm
 *.mkv
+
