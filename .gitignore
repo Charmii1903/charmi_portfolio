@@ -15,10 +15,3 @@ dist
 build
 
 .env
-
-*.mp4
-*.mov
-*.avi
-*.webm
-*.mkv
-
