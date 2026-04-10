@@ -74,7 +74,7 @@ const pythonProjects: Project[] = [
     description:
       "A touchless smart mouse powered by hand gestures.",
     tags: ["Python"],
-    video: videos.mouse,
+    video: videos.s_mouse,
   }
 ]
 /* ================= PAGE ================= */
