@@ -19,9 +19,9 @@ import { images } from "@/lib/cloudinary"
 
 const skills = [
   { category: "Frontend", items: ["React.js", "Next.js", "HTML", "CSS", "JavaScript", "Tailwind CSS"] },
-  { category: "Backend", items: ["Node.js", "MongoDB", "Strapi"] },
+  { category: "Backend", items: ["Node.js", "Strapi"] },
   { category: "Design", items: ["Figma", "UI/UX"] },
-  { category: "Languages", items: ["JavaScript", "Python", "C++"] },
+  { category: "Languages", items: ["JavaScript", "Python"] },
 ]
 
 const education = [

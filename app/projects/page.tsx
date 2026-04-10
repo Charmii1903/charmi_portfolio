@@ -27,7 +27,7 @@ const webProjects: Project[] = [
     description:
       "A smart travel management system that simplifies and personalizes trip planning with intelligent recommendations and automated itineraries.",
     tags: ["React.js", "Node.js", "MongoDB"],
-    video: videos.globetrotter,   
+    video: videos.globetrotter,
   },
   {
     title: "DOCUSYNC",
@@ -68,14 +68,27 @@ const designProjects: Project[] = [
     figmaLink: "https://www.figma.com/design/58jRBknejv5qjRIHxDloq6/photobooth?node-id=0-1&p=f&t=rvfDIzGPtlz4Rjls-0",
   },
 ]
-
+const pythonProjects: Project[] = [
+  {
+    title: "Gesture controlled smart mouse",
+    description:
+      "A touchless smart mouse powered by hand gestures.",
+    tags: ["Python"],
+    video: videos.mouse,
+  }
+]
 /* ================= PAGE ================= */
 
 export default function ProjectsPage() {
-  const [activeTab, setActiveTab] = useState<"web" | "design">("web")
+  const [activeTab, setActiveTab] = useState<"web" | "design" | "python">("web")
   const [activeVideo, setActiveVideo] = useState<string | null>(null)
 
-  const projects = activeTab === "web" ? webProjects : designProjects
+  const projects =
+  activeTab === "web"
+    ? webProjects
+    : activeTab === "design"
+    ? designProjects
+    : pythonProjects
 
   return (
     <PageWrapper title="My Projects">
@@ -83,8 +96,9 @@ export default function ProjectsPage() {
       {/* ================= TABS ================= */}
       <Reveal>
         <div className="flex justify-center gap-2 mb-8">
-          {(["web", "design"] as const).map((tab) => {
-            const Icon = tab === "web" ? Code2 : Palette
+          {(["web", "design", "python"] as const).map((tab) => {
+            const Icon =
+  tab === "web" ? Code2 : tab === "design" ? Palette : Code2
             const isActive = activeTab === tab
 
             return (
@@ -98,7 +112,11 @@ export default function ProjectsPage() {
                 `}
               >
                 <Icon className="w-4 h-4" />
-                {tab === "web" ? "Web Development" : "UI/UX Design"}
+                {tab === "web"
+  ? "Web Development"
+  : tab === "design"
+  ? "UI/UX Design"
+  : "Python / ML"}
               </button>
             )
           })}
