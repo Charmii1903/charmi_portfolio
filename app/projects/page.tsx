@@ -77,7 +77,7 @@ const pythonProjects: Project[] = [
     video: videos.s_mouse,
   }
 ]
-/* ================= PAGE ================= */
+
 
 export default function ProjectsPage() {
   const [activeTab, setActiveTab] = useState<"web" | "design" | "python">("web")
