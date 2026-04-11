@@ -49,9 +49,7 @@ export function TypewriterMachine({ lines }: TypewriterMachineProps) {
     }
   }, [currentIndex, text, typeNextChar])
 
-  /* ------------------------------
-     Tail animation
-  ------------------------------ */
+ 
   useEffect(() => {
     tailControls.start({
       rotateZ: [-6, 3, -3],
